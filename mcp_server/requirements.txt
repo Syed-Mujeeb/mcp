@@ -1,0 +1,7 @@
+# requests
+# mcpengine[cli,lambda]
+# mcp-openapi-proxy
+# mcp_lambda
+mcpengine[cli,lambda]==0.3.0
+
+# awslabs.aws_serverless_mcp_server
